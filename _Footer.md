@@ -2,6 +2,8 @@
 ## * [Placa Madre](https://github.com/AlessandroKlein/Impresora-3D/wiki/Placa-madre)
 
 
+***
+
 <div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/1.png"></div>
 <div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/2.png"></div>
 <div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/3.png"></div>
