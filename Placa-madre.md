@@ -1,20 +1,20 @@
 ## Conectores
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/1.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/1.png"></div>
 
 ## Pines 
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/2.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/2.png"></div>
 
 ## Dimensiones generales
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/3.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/3.png"></div>
 
 
 
 ## Principales características
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/4.jpg)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/4.jpg"></div>
 
 ### Las características más importantes que podríamos destacar sobre las nuevas BTT Octopus Pro son las siguientes:
 
@@ -48,7 +48,7 @@
 
 
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/5.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/5.png"></div>
 
 Para empezar se ha añadido soporte para drivers de alto voltaje (HV), en concreto hasta 60V teóricos aunque aconsejamos trabajar con sistemas de 48V. Por supuesto podemos usar nuestra placa Octopus PRO con drivers estándar gracias a que BigTreeTech ha puesto a nuestra disposición un jumper para elegir un modo u otro.
 
@@ -56,20 +56,20 @@ Para empezar se ha añadido soporte para drivers de alto voltaje (HV), en concre
 
 ## Soporta
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/6.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/6.png"></div>
 
 
 
 ## Coneccion para 24v
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/7.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/7.png"></div>
 
 En el caso que usemos drivers normales colocaremos el jumper de la parte superior del zócalo (debajo del conector del cable del motor) en la parte derecha, en ese caso los drivers usarían la entrada de corriente MOTHERBOARD que normalmente es 24v.
 
 
 ## Coneccion para 60v
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/8.png)
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/8.png"></div>
 
 En el caso que usemos drivers HV colocaremos el jumper en la parte izquierda haciendo que la alimentación de nuestros drivers usen la entrada de corriente MOTOR POWER IN que podremos alcanzar hasta 60V.
 
@@ -77,8 +77,7 @@ En el caso que usemos drivers HV colocaremos el jumper en la parte izquierda hac
 
 ## Sensores PT100/PT1000
 
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/9.png)
-
+<div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/9.png"></div>
 
 
 La Octopus PRO incluye la electrónica necesaria para poder usar los excelentes sensores PT100, soportando sensores de 2, 3 y 4 cables usando un micro-switch para indicarle a la placa qué tipo estamos utilizando en cada momento.
