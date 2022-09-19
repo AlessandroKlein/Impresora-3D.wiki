@@ -1,10 +1,10 @@
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/1.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/2.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/3.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/4.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/5.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/6.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/7.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/8.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/9.png)
-![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/10.png)
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/1.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/2.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/3.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/4.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/5.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/6.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/7.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/8.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/9.png)</div>
+ <div align="middle">![](https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/10.png)</div>
