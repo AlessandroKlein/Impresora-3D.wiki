@@ -85,16 +85,16 @@ La Octopus PRO incluye la electrónica necesaria para poder usar los excelentes 
 
 Configuración de micro-switches dependiendo del tipo de sensor PT100 usado:
 
-1	2	3	4	Sensor
+1 - 	2 - 	3 - 	4 - 	Sensor
 
-ON	ON	ON	OFF	PT100 – 2 cables
+ON - 	ON - 	ON - 	OFF -  - 	PT100 – 2 cables
 
-ON	ON	OFF	ON	PT1000 – 2 cables
+ON - 	ON - 	OFF - 	ON -  - 	PT1000 – 2 cables
 
-OFF	ON	ON	OFF	PT100 – 3 cables (*)
+OFF - 	ON - 	ON - 	OFF -  - 	PT100 – 3 cables (*)
 
-OFF	ON	OFF	ON	PT1000 – 3 cables (*)
+OFF - 	ON - 	OFF - 	ON -  - 	PT1000 – 3 cables (*)
 
-OFF	OFF	ON	OFF	PT100 – 4 cables
+OFF - 	OFF - 	ON - 	OFF -  - 	PT100 – 4 cables
 
-OFF	OFF	OFF	ON	PT1000 – 4 cables
+OFF - 	OFF - 	OFF - 	ON -  - 	PT1000 – 4 cables
