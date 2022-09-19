@@ -1,5 +1,5 @@
 # WiKi
-* [Placa Madre](https://github.com/AlessandroKlein/Impresora-3D/wiki/Placa-madre)
+## * [Placa Madre](https://github.com/AlessandroKlein/Impresora-3D/wiki/Placa-madre)
 
 
 <div align="middle"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Precentacion/1.png"></div>
