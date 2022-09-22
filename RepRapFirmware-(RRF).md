@@ -1,1 +1,34 @@
-# RepRapFirmware (RRF)
+[# Wiki RRF de la placa BTT Octopus Pro V1.0](https://teamgloomy.github.io/btt_octopus_pro_1.0_f429_general.html)
+
+
+
+<figure class="table">
+    <table>
+        <tbody>
+            <tr>
+                <td><span style="background-color:hsl(0, 75%, 60%);">Hay dos tipos de BTT Octopus Pro v1.0. Uno usa un STM32F446ZET6 y el otro usa un STM32F429ZGT6. Team Gloomy y este puerto solo son compatibles con las placas basadas en STM32F429ZGT6.</span></td>
+            </tr>
+        </tbody>
+    </table>
+</figure>
+
+## Driver Jumpers
+Los puentes deben instalarse como se indica a continuación. La "interpolación de modo SPI" es compatible con los controladores TMC5160. Se debe usar la "interpolación de modo UART" cuando se usan controladores inteligentes (es decir, TMC2208, TMC2209, TMC2225 y TMC2226)
+
+<div align="middle">Ubicaciones de los puentes del controlador BTT Octopus Pro v1.0 UART<img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/Wiki/1.png"></div>
+
+
+<div align="middle">Ubicaciones de los puentes del controlador BTT Octopus Pro v1.0 SPI<img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/Wiki/2.png"></div>
+
+## Pin de diagnóstico del conductor (Driver Diag Pin)
+<h3>Si desea utilizar la búsqueda de referencia sin sensor, debe agregar un puente al lado de cada final de carrera apropiado, como se muestra a continuación.</h3>
+<div align="middle">BTT Octopus Pro v1.0 Pro v1.0 F429 Versión Sensorless Homing Jumper Ubicaciones<img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/Wiki/3.png"></div>
+
+## Voltaje de los drivers
+<h3>Los puentes para cada controlador deben configurarse como se muestra a continuación si desea alimentarlos desde VIN (12/24v).</h3>
+
+<div align="middle">Ubicaciones de los puentes del controlador BTT Octopus Pro v1.0 12/24v<img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/Wiki/4.png"></div>
+
+<h3>Los puentes para cada controlador deben configurarse como se muestra a continuación si desea alimentarlos desde la entrada MOT-PWR (hasta 60v).</h3>
+<div align="middle">Ubicaciones de los puentes del controlador BTT Octopus Pro v1.0 60v<img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Placa%20madre/Imagenes/Wiki/5.png"></div>
+
