@@ -1,6 +1,8 @@
 [# Wiki RRF de la placa BTT Octopus Pro V1.0](https://teamgloomy.github.io/btt_octopus_pro_1.0_f429_general.html)
 
 
+# Configuraciones físicas en la placa
+***
 
 <figure class="table">
     <table>
