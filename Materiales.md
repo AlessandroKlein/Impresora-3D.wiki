@@ -19,6 +19,6 @@
     - BTT TFT "Tft35 V3.0"
 ***
 # Filamento   
-## (Cálculo con pruebas y piezas finales)
+### (Cálculo con pruebas y piezas finales)
     - 3Kg de PETG 
     - 1Kg de ABS
