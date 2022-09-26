@@ -22,3 +22,13 @@
 ### (Cálculo con pruebas y piezas finales)
     - 3Kg de PETG 
     - 1Kg de ABS
+
+***
+
+# Terminales
+    - Conector Hembra Cable 2.50mm 4 Vias Tipo "Jst Xh"
+    - Conector Hembra Cable 2.50mm 5 Vias Tipo "Jst Xh"
+    - Conector Hembra Cable 2.50mm 2 Vias Tipo "Jst Xh"
+    - Conectores Hembra Para Pines Cuadrados 2 Vias 2.54mm
+
+***
