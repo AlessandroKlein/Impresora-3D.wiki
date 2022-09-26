@@ -10,7 +10,7 @@
         - 1 de 570mm
 ***
 # Extrusor
-    - Extrusor BMG y V6
+    - Extrusor BMG
 ***
 # Placa madre
     - BTT Octopus Pro V1.0
