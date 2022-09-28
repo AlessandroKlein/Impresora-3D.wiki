@@ -1,2 +1,2 @@
 ## BLTouch
-        - Offset from hotend: X0 Y-31.
+        - Offset del hotend: X0 Y-31.
