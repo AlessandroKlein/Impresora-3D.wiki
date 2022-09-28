@@ -8,6 +8,18 @@
         - 4 de 500mm
         - 2 de 560mm
         - 1 de 570mm
+
+    * Otros elementos para la estructura
+        - 24 de F623ZZ
+        - 4 m de GT2 de 6 mm 
+        - 2 tornillos de 8mm de 40cm
+        - 2 acoplador de 8x5x25 mm
+        - 
+        - 
+        - 
+        - 
+        - 
+
 ***
 
 # Componentes electrónicos
@@ -27,6 +39,14 @@
     - Conector Hembra Cable 2.50mm 5 Vias Tipo "Jst Xh"
     - Conector Hembra Cable 2.50mm 2 Vias Tipo "Jst Xh"
     - Conectores Hembra Para Pines Cuadrados 2 Vias 2.54mm
+
+## Fuente
+    - Fuente de alimentación DC 24V 20A/30A
+
+## Interruptores
+    - 2 Finales de carrera
+    - 1 Interruptor momentáneo de 16 mm con led 110/220 V
+    - 1 Interruptor momentáneo de 16 mm con led 12/24 V
 ***
 
 # Filamento   
@@ -37,4 +57,3 @@
 
 
 ***
-
