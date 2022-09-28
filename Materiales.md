@@ -14,11 +14,6 @@
         - 4 m de GT2 de 6 mm 
         - 2 tornillos de 8mm de 40cm
         - 2 acoplador de 8x5x25 mm
-        - 
-        - 
-        - 
-        - 
-        - 
 
 ***
 
@@ -47,6 +42,19 @@
     - 2 Finales de carrera
     - 1 Interruptor momentáneo de 16 mm con led 110/220 V (Sin retención)
     - 1 Interruptor momentáneo con retención de 16 mm con led 12/24 V
+
+
+## Cooler fan (Connector dos pines)
+    - 4 cooler 4040 12/24 V 
+    - 1 Turbina Fan De Capa 24v 5015
+    - 2 Fan Capa 24v 4010 (Opcional)
+    -  Cooler Fan 12cm (Opcional)
+
+## Cama
+    - CR-10 Cama caliente de Aluminio 24V
+    - Cama Caliente Silicona 24v 30cm
+    - Base Cama Cristal Vidrio Carborundum 370x377mm Ender-5 Plus
+    - 4 Resorte Cama Caliente
 ***
 
 # Filamento   
