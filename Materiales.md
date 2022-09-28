@@ -45,8 +45,8 @@
 
 ## Interruptores
     - 2 Finales de carrera
-    - 1 Interruptor momentáneo de 16 mm con led 110/220 V
-    - 1 Interruptor momentáneo de 16 mm con led 12/24 V
+    - 1 Interruptor momentáneo de 16 mm con led 110/220 V (Sin retención)
+    - 1 Interruptor momentáneo con retención de 16 mm con led 12/24 V
 ***
 
 # Filamento   
