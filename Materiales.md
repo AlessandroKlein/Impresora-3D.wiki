@@ -55,13 +55,13 @@
     - Cama Caliente Silicona 24v 30cm
     - Base Cama Cristal Vidrio Carborundum 370x377mm Ender-5 Plus
     - 4 Resorte Cama Caliente
+
 ***
 
 # Filamento   
 ### (Cálculo con pruebas y piezas finales)
     - 3Kg de PETG 
     - 1Kg de ABS
-
-
+    - 3Kg de PLA
 
 ***
