@@ -1,18 +1,18 @@
 # Estructura
 
     * Perfiles 2040
-        - 4 de 510mm
-        - 2 de 515mm
+        - 4 de 510 mm
+        - 2 de 515 mm
 
     * Perfiles 2020
-        - 4 de 500mm
-        - 2 de 560mm
-        - 1 de 570mm
+        - 4 de 500 mm
+        - 2 de 560 mm
+        - 1 de 570 mm
 
     * Otros elementos para la estructura
         - 24 de F623ZZ
-        - 4 m de GT2 de 6 mm 
-        - 2 tornillos de 8mm de 40cm
+        - 4 m de Correa Gt2 6mm Alma De Acero
+        - 2 tornillos de 8 mm de 40 cm
         - 2 acoplador de 8x5x25 mm
 
 ***
@@ -30,10 +30,10 @@
     - BTT TFT "Tft35 V3.0"
 
 ## Terminales
-    - Conector Hembra Cable 2.50mm 4 Vias Tipo "Jst Xh"
-    - Conector Hembra Cable 2.50mm 5 Vias Tipo "Jst Xh"
-    - Conector Hembra Cable 2.50mm 2 Vias Tipo "Jst Xh"
-    - Conectores Hembra Para Pines Cuadrados 2 Vias 2.54mm
+    - Conector Hembra Cable 2.50mm 4 Vías Tipo "Jst Xh"
+    - Conector Hembra Cable 2.50mm 5 Vías Tipo "Jst Xh"
+    - Conector Hembra Cable 2.50mm 2 Vías Tipo "Jst Xh"
+    - Conectores Hembra Para Pines Cuadrados 2 Vías 2.54mm
 
 ## Fuente
     - Fuente de alimentación DC 24V 20A/30A
@@ -51,8 +51,9 @@
     -  Cooler Fan 12cm (Opcional)
 
 ## Cama
+### (Diferentes opciones)
     - CR-10 Cama caliente de Aluminio 24V
-    - Cama Caliente Silicona 24v 30cm
+    - Cama Caliente Silicona 24v 30 cm
     - Base Cama Cristal Vidrio Carborundum 370x377mm Ender-5 Plus
     - 4 Resorte Cama Caliente
 
@@ -69,9 +70,31 @@
 # Tornillos y tuercas
 ### por lo general, una gran cantidad de tornillos se vende a granel, así que redondeé las cantidades.
 
-    - 2 x M4 Nut
-    - 40 x M3 T-nut
-    - 62 x M3 0.5mm Washer
-    - 26 x M3 Nut
-    - 16 x M3 Nyloc
-
+    - 2 x Tuercas M4 
+    - 40 x Tuercas en T M3
+    - 62 x Arandelas M3 0.5mm
+    - 26 x Tuercas M3
+    - 16 x Tuerca de nyloc M3
+    - 300 x  M5 10 mm Tornillo de cabeza hueca y semiesférica  (compre al menos 300~350)
+    - 2 x  M5 16 mm tornillo de cabeza hueca de botón
+    - 4 x  M5 35 mm tornillo de cabeza hueca de botón
+    - 200 x Arandelas M5
+    - 4 x Tornillos para máquina de cabeza plana M4 de 40 mm - solo con lecho CR-10 de 24 V
+    - 2 x Cabezas hexagonales M4 de 30 mm
+    - 78 x  M3 Tornillo de cabeza hueca de 8 mm (compre al menos 100)
+    - 4 x Tornillos para máquina de cabeza plana M3 de 40 mm: solo si se utiliza la cama Anet E12 de 12 V
+    - 2 x Tornillos de cabeza hueca M3 de 50 mm
+    - 13 x Tornillos de cabeza hueca M3 de 35 mm
+    - 2 x Tornillos de cabeza hueca M3 de 30 mm
+    - 1 x Tornillo de cabeza hueca M3 de 16 mm
+    - 5 x Tornillos de cabeza hueca M3 de 16 mm: solo si NO se usa la cubierta de bloque
+    - 3 x Cabezas redondas Phillips M3 de 25 mm
+    - 1 x Cabeza redonda Phillips M3 de 22 mm
+    - 4 x Tornillos de cabeza hueca M3 de 40 mm
+    - 11 x Cabeza redonda Phillips M3 de 14 mm
+    - 2 x Cabezas redondas Phillips M3 de 18 mm
+    - 3 x Tornillos de cabeza hueca M3 de 25 mm
+    - 2 x Tornillos de cabeza hueca M3 de 10 mm
+    - 8 x Tornillos de cabeza hueca M3 de 22 mm
+    - 8 x Tornillos de cabeza hueca M3 de 12 mm
+    - 4 x Tornillos de máquina de cabeza plana M2.5 de 12 mm
