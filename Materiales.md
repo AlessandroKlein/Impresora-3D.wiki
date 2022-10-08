@@ -65,3 +65,13 @@
     - 3Kg de PLA
 
 ***
+
+# Tornillos y tuercas
+### por lo general, una gran cantidad de tornillos se vende a granel, así que redondeé las cantidades.
+
+    - 2 x M4 Nut
+    - 40 x M3 T-nut
+    - 62 x M3 0.5mm Washer
+    - 26 x M3 Nut
+    - 16 x M3 Nyloc
+
