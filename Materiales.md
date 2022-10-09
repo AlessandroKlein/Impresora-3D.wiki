@@ -9,12 +9,6 @@
         - 2 de 560 mm
         - 1 de 570 mm
 
-    * Otros elementos para la estructura
-        - 24 de F623ZZ
-        - 4 m de Correa Gt2 6mm Alma De Acero
-        - 2 tornillos de 8 mm de 40 cm
-        - 2 acoplador de 8x5x25 mm
-
 ### Notas:
 
 - Sea preciso y utilice las extrusiones correctas sin atajos. usar el perfil 2020 en lugar de 2040 puede reducir la rigidez del marco.
@@ -23,10 +17,12 @@
 # Sistema de movimiento
 
     - 3 x carro Mgn12H + rieles de 500 mm
-    - 4 x Barra Eje Lineal + Rodamiento Lineal 8mm Impresora 3d
+    - 4 x Barra Eje Lineal 400 mm + Rodamiento Lineal 8mm Impresora 3d
     - 2 x Varilla 8*2 mm + Tuerca Antibacklash
     - 2 x poleas GT2 de 16 dientes de 5 mm de diámetro
     - 24 x Rodamientos F623 ZZ
+    - 4m de Correa Gt2 6mm Alma De Acero
+    - 2 x acoplador de 8x5x25 mm
 
 ## Nota
 - Se pueden utilizar 2 mas para el sistema de movimiento de la cama caliente. (Se deberán agregar 2 perfiles 2040 de 510 mm)
