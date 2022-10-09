@@ -15,6 +15,19 @@
         - 2 tornillos de 8 mm de 40 cm
         - 2 acoplador de 8x5x25 mm
 
+### Notas:
+
+- Sea preciso y utilice las extrusiones correctas sin atajos. usar el perfil 2020 en lugar de 2040 puede reducir la rigidez del marco.
+
+***
+# Sistema de movimiento
+
+    - 3 x carro Mgn12H + rieles de 500 mm
+    - 4 x Barra Eje Lineal + Rodamiento Lineal 8mm Impresora 3d
+
+## Nota
+- Se pueden utilizar 2 mas para el sistema de movimiento de la cama caliente. (Se deberán agregar 2 perfiles 2040 de 510 mm)
+
 ***
 
 # Componentes electrónicos
