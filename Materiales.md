@@ -24,6 +24,7 @@
 
     - 3 x carro Mgn12H + rieles de 500 mm
     - 4 x Barra Eje Lineal + Rodamiento Lineal 8mm Impresora 3d
+    - 2 x Varilla 8*2 mm + Tuerca Antibacklash
 
 ## Nota
 - Se pueden utilizar 2 mas para el sistema de movimiento de la cama caliente. (Se deberán agregar 2 perfiles 2040 de 510 mm)
