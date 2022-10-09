@@ -25,6 +25,7 @@
     - 3 x carro Mgn12H + rieles de 500 mm
     - 4 x Barra Eje Lineal + Rodamiento Lineal 8mm Impresora 3d
     - 2 x Varilla 8*2 mm + Tuerca Antibacklash
+    - 2 x poleas GT2 de 16 dientes de 5 mm de diámetro
 
 ## Nota
 - Se pueden utilizar 2 mas para el sistema de movimiento de la cama caliente. (Se deberán agregar 2 perfiles 2040 de 510 mm)
@@ -32,7 +33,6 @@
 ***
 
 # Componentes electrónicos
-    - Rele Estado Solido 80 Amp 3-32vcc 24-380vac
 
 ## Extrusor
     - Extrusor BMG
@@ -53,6 +53,7 @@
     - Fuente de alimentación DC 24V 20A/30A
 
 ## Interruptores
+    - Rele Estado Solido 80 Amp 3-32vcc 24-380vac
     - 2 Finales de carrera
     - 1 Interruptor momentáneo de 16 mm con led 110/220 V (Sin retención)
     - 1 Interruptor momentáneo con retención de 16 mm con led 12/24 V
@@ -70,6 +71,9 @@
     - Cama Caliente Silicona 24v 30 cm
     - Base Cama Cristal Vidrio Carborundum 370x377mm Ender-5 Plus
     - 4 Resorte Cama Caliente
+
+## Motores
+    - 5 x Nema 17 1.8º por paso 2A
 
 ***
 
