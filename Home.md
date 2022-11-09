@@ -10,3 +10,5 @@
 - ### [RepRapFirmware (RRF)](https://github.com/AlessandroKlein/Impresora-3D/wiki/RepRapFirmware-(RRF))
 
 - ### [Regulación de Drivers](https://github.com/AlessandroKlein/Impresora-3D/wiki/Regulaci%C3%B3n-de-Drivers)
+
+- ### [Configuración de Cura](https://github.com/AlessandroKlein/Impresora-3D/wiki/Configuraci%C3%B3n-de-Cura)
