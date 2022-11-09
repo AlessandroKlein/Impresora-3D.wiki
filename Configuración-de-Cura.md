@@ -1,3 +1,7 @@
+<div align="middle"><figure class="image image_resized" style="width:100%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Cura/1.png" sizes="1000vw" width="770"></figure></div>
+
+<div align="middle"><figure class="image image_resized" style="width:100%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Cura/2.png" sizes="1000vw" width="770"></figure></div>
+
 # Iniciar Gcode
     ;----------------------------------------
     G21 ;metric values
