@@ -1,13 +1,12 @@
 # Estructura
 
     * Perfiles 2040
-        - 4 de 510 mm
-        - 2 de 515 mm
+        - 4 de 700 mm
+        - 6 de 515 mm
 
     * Perfiles 2020
-        - 4 de 500 mm
-        - 2 de 560 mm
-        - 1 de 570 mm
+        - 4 de 600 mm
+        - 1 de 580 mm
 
 ### Notas:
 
