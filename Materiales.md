@@ -112,3 +112,16 @@
     - 8 x Tornillos de cabeza hueca M3 de 22 mm
     - 8 x Tornillos de cabeza hueca M3 de 12 mm
     - 4 x Tornillos de máquina de cabeza plana M2.5 de 12 mm
+
+
+***
+
+<div align="middle"><figure class="image image_resized" style="width:20%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Ima/1.jpg" sizes="100vw" width="512"></figure><div align="middle"></div>
+
+<div align="middle"><figure class="image image_resized" style="width:20%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Ima/2.jpg" sizes="100vw" width="512"></figure><div align="middle"></div>
+
+<div align="middle"><figure class="image image_resized" style="width:20%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Ima/3.jpg" sizes="100vw" width="512"></figure><div align="middle"></div>
+
+<div align="middle"><figure class="image image_resized" style="width:20%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Ima/4.jpg" sizes="100vw" width="512"></figure><div align="middle"></div>
+
+<div align="middle"><figure class="image image_resized" style="width:20%;"><img src="https://github.com/AlessandroKlein/Impresora-3D/blob/main/Imagenes/Ima/5.mp4" sizes="100vw" width="512"></figure><div align="middle"></div>
