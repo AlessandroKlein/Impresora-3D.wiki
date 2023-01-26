@@ -10,6 +10,7 @@
 
 # BMG
 
+### BLTouch
         G31 P25 X28.5 Y-5 Z1.65
 
 o / or
