@@ -18,7 +18,7 @@ o / or
 
 
 
-#Bracket Hotend
+# Bracket Hotend
 
 ### BLTouch
         - Offset del hotend: X0 Y-31.
