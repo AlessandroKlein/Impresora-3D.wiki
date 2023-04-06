@@ -23,6 +23,16 @@
     - 4m de Correa Gt2 6mm Alma De Acero
     - 2 x acoplador de 8x5x25 mm
 
+## Alternativa
+
+    - 3 x carro Mgn12H + rieles de 500 mm
+    - 2 x Barra Eje Lineal 400 mm + Rodamiento Lineal 8mm Impresora 3d
+    - 2 x Varilla 8*2 mm + Tuerca Antibacklash
+    - 2 x poleas GT2 de 16 dientes de 5 mm de diámetro
+    - 24 x Rodamientos F623 ZZ
+    - 4m de Correa Gt2 6mm Alma De Acero
+    - 2 x acoplador de 8x5x25 mm
+
 ## Nota
 - Se pueden utilizar 2 mas para el sistema de movimiento de la cama caliente. (Se deberán agregar 2 perfiles 2040 de 510 mm)
 
