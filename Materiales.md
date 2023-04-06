@@ -2,7 +2,7 @@
 
     * Perfiles 2040
         - 4 de 700 mm
-        - 6 de 515 mm
+        - 6 de 615 mm
 
     * Perfiles 2020
         - 4 de 600 mm
